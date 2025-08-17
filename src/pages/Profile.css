@@ -1,0 +1,26 @@
+.profile-page {
+  text-align: center;
+  padding: 2rem;
+}
+
+.profile-header {
+  margin-bottom: 2rem;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #007bff;
+}
+
+.profile-name {
+  margin: 1rem 0 0.3rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.profile-email {
+  color: gray;
+  font-size: 1rem;
+}
